@@ -1,6 +1,6 @@
 # JNTU CGPA Calculator
 
-A full-stack SGPA/CGPA calculator and target planner covering **4 JNTU universities**, **5,247 verified subjects**, and **auto-fill grade extraction from result PDFs and screenshots**.
+A full-stack SGPA/CGPA calculator and target planner covering **4 JNTU universities**, **5,308 verified subjects**, and **auto-fill grade extraction from result PDFs and screenshots**.
 
 Built with Node.js, Express 5, EJS, MySQL, `pdf-parse`, Gemini Vision (`@google/genai`), and browser-side `Tesseract.js` fallback.
 
@@ -45,14 +45,14 @@ Built with Node.js, Express 5, EJS, MySQL, `pdf-parse`, Gemini Vision (`@google/
 
 | File | University | Regulation | Rows |
 | --- | --- | --- | ---: |
-| `r20_jntugv_all.sql` | JNTU-GV | R20 | 609 |
+| `r20_jntugv_all.sql` | JNTU-GV | R20 | 670 |
 | `r23_jntugv_all.sql` | JNTU-GV | R23 | 785 |
 | `r20_jntuk_all.sql` | JNTUK | R20 | 793 |
 | `r23_jntuk_all.sql` | JNTUK | R23 | 846 |
 | `r22_jntuh_all.sql` | JNTUH | R22 | 708 |
 | `r20_jntua_all.sql` | JNTUA | R20 | 768 |
 | `r23_jntua_all.sql` | JNTUA | R23 | 738 |
-| **Total** | | | **5,247** |
+| **Total** | | | **5,308** |
 
 > Note: `schema sql.sql` contains early sample seed rows for local prototyping. For production, create the `subjects` table and import only the 7 `r*.sql` files above.
 

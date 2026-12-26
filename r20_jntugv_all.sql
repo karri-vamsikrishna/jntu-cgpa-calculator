@@ -760,4 +760,80 @@ INSERT INTO subjects (university, regulation, branch, semester, name, credits) V
 -- 4-2 Semester (12 credits)
 ('JNTU-GV', 'R20', 'CSO', 'sem8', 'Project Work, Seminar and Internship in Industry', 12);
 
+-- ============================================================
+-- AIDS (JNTU-GV R20) — 61 subjects, 160.0 credits
+-- ============================================================
+DELETE FROM subjects WHERE university = 'JNTU-GV' AND regulation = 'R20' AND branch = 'AIDS';
+
+INSERT INTO subjects (university, regulation, branch, semester, name, credits) VALUES
+-- 1-1 Semester (19.5 credits)
+('JNTU-GV', 'R20', 'AIDS', 'sem1', 'Communicative English', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem1', 'Mathematics - I', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem1', 'Applied Chemistry', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem1', 'Programming for Problem Solving using C', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem1', 'Computer Engineering Workshop', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem1', 'English Communication Skills Laboratory', 1.5),
+('JNTU-GV', 'R20', 'AIDS', 'sem1', 'Applied Chemistry Lab', 1.5),
+('JNTU-GV', 'R20', 'AIDS', 'sem1', 'Programming for Problem Solving using C Lab', 1.5),
+-- 1-2 Semester (19.5 credits)
+('JNTU-GV', 'R20', 'AIDS', 'sem2', 'Mathematics - II', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem2', 'Applied Physics', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem2', 'Digital Logic Design', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem2', 'Python Programming', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem2', 'Data Structures', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem2', 'Applied Physics Lab', 1.5),
+('JNTU-GV', 'R20', 'AIDS', 'sem2', 'Python Programming Lab', 1.5),
+('JNTU-GV', 'R20', 'AIDS', 'sem2', 'Data Structures Lab', 1.5),
+-- 2-1 Semester (21.5 credits)
+('JNTU-GV', 'R20', 'AIDS', 'sem3', 'Mathematics - III', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem3', 'Mathematical Foundations of Computer Science', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem3', 'Introduction to Artificial Intelligence and Data Science', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem3', 'Object Oriented Programming with Java', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem3', 'Database Management Systems', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem3', 'Introduction to Artificial Intelligence and Data Science Lab', 1.5),
+('JNTU-GV', 'R20', 'AIDS', 'sem3', 'Object Oriented Programming with Java Lab', 1.5),
+('JNTU-GV', 'R20', 'AIDS', 'sem3', 'Database Management Systems Lab', 1.5),
+('JNTU-GV', 'R20', 'AIDS', 'sem3', 'Mobile App Development', 2),
+-- 2-2 Semester (21.5 credits)
+('JNTU-GV', 'R20', 'AIDS', 'sem4', 'Probability and Statistics', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem4', 'Computer Organization', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem4', 'Data Warehousing and Mining', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem4', 'Formal Languages and Automata Theory', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem4', 'Managerial Economics and Financial Accountancy', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem4', 'R Programming Lab', 1.5),
+('JNTU-GV', 'R20', 'AIDS', 'sem4', 'Data Mining using Python Lab', 1.5),
+('JNTU-GV', 'R20', 'AIDS', 'sem4', 'Web Application Development Lab', 1.5),
+('JNTU-GV', 'R20', 'AIDS', 'sem4', 'MongoDB', 2),
+-- 3-1 Semester (21.5 credits)
+('JNTU-GV', 'R20', 'AIDS', 'sem5', 'Compiler Design', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem5', 'Operating Systems', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem5', 'Machine Learning', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem5', 'Open Elective - I', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem5', 'Professional Elective - I', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem5', 'Operating Systems & Compiler Design Lab', 1.5),
+('JNTU-GV', 'R20', 'AIDS', 'sem5', 'Machine Learning Lab', 1.5),
+('JNTU-GV', 'R20', 'AIDS', 'sem5', 'Skill Oriented Course - III', 2),
+('JNTU-GV', 'R20', 'AIDS', 'sem5', 'Summer Internship (2 Months)', 1.5),
+-- 3-2 Semester (21.5 credits)
+('JNTU-GV', 'R20', 'AIDS', 'sem6', 'Computer Networks', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem6', 'Big Data Analytics', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem6', 'Design and Analysis of Algorithms', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem6', 'Professional Elective - II', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem6', 'Open Elective - II', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem6', 'Computer Networks Lab', 1.5),
+('JNTU-GV', 'R20', 'AIDS', 'sem6', 'Big Data Analytics Lab', 1.5),
+('JNTU-GV', 'R20', 'AIDS', 'sem6', 'Deep Learning with Tensorflow', 1.5),
+('JNTU-GV', 'R20', 'AIDS', 'sem6', 'MEAN Stack Technologies - Module I', 2),
+-- 4-1 Semester (23.0 credits)
+('JNTU-GV', 'R20', 'AIDS', 'sem7', 'Professional Elective - III', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem7', 'Professional Elective - IV', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem7', 'Professional Elective - V', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem7', 'Open Elective - III', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem7', 'Open Elective - IV', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem7', 'Universal Human Values 2: Understanding Harmony', 3),
+('JNTU-GV', 'R20', 'AIDS', 'sem7', 'Skill Oriented Course - V', 2),
+('JNTU-GV', 'R20', 'AIDS', 'sem7', 'Industrial/Research Internship (2 Months)', 3),
+-- 4-2 Semester (12.0 credits)
+('JNTU-GV', 'R20', 'AIDS', 'sem8', 'Major Project Work, Seminar, Internship', 12);
+
 SET SQL_SAFE_UPDATES = 1;
